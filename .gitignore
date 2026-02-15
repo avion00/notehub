@@ -36,5 +36,11 @@ Thumbs.db
 # Media uploads
 backend/media/
 
+# Static files (collected)
+backend/staticfiles/
+
+# Frontend build output
+frontend/dist/
+
 # Logs
 *.log
